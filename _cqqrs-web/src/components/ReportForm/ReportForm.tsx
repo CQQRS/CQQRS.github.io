@@ -224,6 +224,7 @@ export default function ReportFormBuilder({ }: ReportFormBuilderProps) {
 				<br />
 				eg. VK1AA, VK2BB, VK3CC
 
+{formState.get("heard40")}
 				<div className="grid gap-4 md:grid-cols-2">
 
 					<BandHeardWorkedBlock
@@ -233,6 +234,7 @@ export default function ReportFormBuilder({ }: ReportFormBuilderProps) {
 						tried={formState.get("tried40") ?? ""}
 						placeholder=""
 						explanation=""
+						regex={/^(?=.*[a-zA-Z])(?=.*[0-9])[a-zA-Z0-9]+$/}
 						onHeardChange={(val)=> setFormVal("heard40",val)}
 						onWorkedChange={(val)=> setFormVal("worked40",val)}
 						onTriedChange={(val)=> setFormVal("tried40",val)}
@@ -245,6 +247,7 @@ export default function ReportFormBuilder({ }: ReportFormBuilderProps) {
 						tried={formState.get("tried80") ?? ""}
 						placeholder=""
 						explanation=""
+						regex={/^(?=.*[a-zA-Z])(?=.*[0-9])[a-zA-Z0-9]+$/}
 						onHeardChange={(val)=> setFormVal("heard80",val)}
 						onWorkedChange={(val)=> setFormVal("worked80",val)}
 						onTriedChange={(val)=> setFormVal("tried80",val)}
@@ -257,6 +260,7 @@ export default function ReportFormBuilder({ }: ReportFormBuilderProps) {
 						tried={formState.get("triedOther") ?? ""}
 						placeholder=""
 						explanation="For other bands, append each callsign with '@' and the band.  Eg. VK4DD@20, VK5EE@20, VK6FF@160"
+						regex={/^(?=.*[a-zA-Z])(?=.*[0-9])[a-zA-Z0-9]+@(?:6|10|12|15|17|20|30|40|80|160)$/}
 						onHeardChange={(val)=> setFormVal("heardOther",val)}
 						onWorkedChange={(val)=> setFormVal("workedOther",val)}
 						onTriedChange={(val)=> setFormVal("triedOther",val)}

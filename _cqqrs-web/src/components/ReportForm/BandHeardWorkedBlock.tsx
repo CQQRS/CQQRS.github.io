@@ -1,5 +1,10 @@
 
+import { useRef, useState } from "react";
+import Tags from "@yaireo/tagify/react";
+import "@yaireo/tagify/dist/tagify.css";
+
 import styles from './ReportForm.module.css';
+import TaggedInput from "./TaggedInput";
 
 export type BandHeardWorkedBlockProps = {
 	band: string;
@@ -7,7 +12,8 @@ export type BandHeardWorkedBlockProps = {
 	worked: string;
 	tried: string;
 	placeholder: string;
-	explanation: String;
+	explanation: string;
+	regex: RegExp;
 	onHeardChange: (value: string) => void;
 	onWorkedChange: (value: string) => void;
 	onTriedChange: (value: string) => void;
@@ -20,10 +26,12 @@ export function BandHeardWorkedBlock({
 	tried,
 	placeholder,
 	explanation,
+	regex,
 	onHeardChange,
 	onWorkedChange,
 	onTriedChange,
 }: BandHeardWorkedBlockProps) {
+
 	return (
 		<div className="space-y-3 rounded-lg border border-slate-200 bg-white p-3 md:col-span-2">
 
@@ -35,42 +43,39 @@ export function BandHeardWorkedBlock({
 					<label htmlFor={`worked-${band}`} className={styles.inlineFieldLabel}>
 						Worked {band}
 					</label>
-					<input
+					<TaggedInput
 						id={`worked-${band}`}
-						type="text"
-						min="0"
-						value={worked}
-						onChange={(e) => onWorkedChange(e.target.value)}
+						onChange={(e) => onWorkedChange(e)}
 						className={`${styles.input} ${styles.inlineFieldInput}`}
 						placeholder={placeholder}
+						regex={regex}
+						value={worked}
 					/>
 				</div>
 				<div className={styles.inlineFieldRow}>
 					<label htmlFor={`heard-${band}`} className={styles.inlineFieldLabel}>
 						Heard {band}
 					</label>
-					<input
+					<TaggedInput
 						id={`heard-${band}`}
-						type="text"
-						min="0"
-						value={heard}
-						onChange={(e) => onHeardChange(e.target.value)}
+						onChange={(e) => onHeardChange(e)}
 						className={`${styles.input} ${styles.inlineFieldInput}`}
 						placeholder={placeholder}
+						regex={regex}
+						value={heard}
 					/>
 				</div>
 				<div className={styles.inlineFieldRow}>
 					<label htmlFor={`tried-${band}`} className={styles.inlineFieldLabel}>
 						Tried {band}
 					</label>
-					<input
+					<TaggedInput
 						id={`tried-${band}`}
-						type="text"
-						min="0"
-						value={tried}
-						onChange={(e) => onTriedChange(e.target.value)}
+						onChange={(e) => onTriedChange(e)}
 						className={`${styles.input} ${styles.inlineFieldInput}`}
 						placeholder={placeholder}
+						regex={regex}
+						value={tried}
 					/>
 				</div>
 			</div>
