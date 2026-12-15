@@ -54,7 +54,7 @@ class MemberController implements IRoutedController
 			"/{callsign}/avitar",
 			fn(Request $req) =>
 			$this->GetAvitar($req->params['callsign'])
-		)->where('callsign', RouteGuard::$Callsign);
+		);  //no routeguard as sometimes people use a silly callsign
 
 		// POST /{callsign}/avitar
 		$this->_router->post(
@@ -101,7 +101,8 @@ class MemberController implements IRoutedController
 
 		$filePath = Config::AvitarPath . "/" . $callsign . "_100.jpg";
 		if (!file_exists($filePath)) {
-			throw new HttpException(404, "Not found.");
+			$this->_log->Debug($callsign . "not found, returning placeholder");
+			$filePath = Config::AvitarPath . "/404_100.jpg";
 		}
 
 		(new ETagManager())->FromFileMDate($filePath)->Set();

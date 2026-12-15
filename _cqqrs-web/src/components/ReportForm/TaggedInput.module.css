@@ -1,0 +1,20 @@
+/* Tagify container styling */
+:global(.tagify) {
+	--tag-bg: #eee;
+	--tag-invalid-bg: #cc0000;
+	--tag-invalid-color: #fff;
+}
+
+:global(.tagify__tag.tagify--notAllowed .tagify__tag-text) {
+	color: #fff !important;
+	opacity: 1 !important;
+}
+
+:global(.tagify__tag.tagify--notAllowed .tagify__tag__removeBtn) {
+	color: #fff !important;
+	opacity: 1 !important;
+}
+
+:global(.tagify .tagify__tag.tagify--notAllowed [contenteditable]) {
+    color: #444 !important;
+}

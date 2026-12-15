@@ -3,15 +3,13 @@
   "version": "1.1.0",
   "private": true,
   "scripts": {
-    "env:dev": "cp ./environment/dev.ts ./environment/environment.ts",
-    "env:prod": "cp ./environment/prod.ts ./environment/environment.ts",
     "docusaurus": "docusaurus",
-    "start": "npm run env:dev && docusaurus start",
-    "build": "npm run env:prod && docusaurus build",
+    "start": "docusaurus start",
+    "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
-    "deploy": "npm run env:prod && docusaurus deploy",
+    "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
-    "serve": "npm run env:prod && docusaurus serve",
+    "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc"
@@ -21,6 +19,7 @@
     "@docusaurus/faster": "3.10.1",
     "@docusaurus/preset-classic": "3.10.1",
     "@mdx-js/react": "^3.0.0",
+    "@yaireo/tagify": "^4.39.0",
     "add": "^2.0.9",
     "clsx": "^2.0.0",
     "juice": "^12.2.3",
@@ -37,6 +36,7 @@
     "@docusaurus/types": "3.10.1",
     "@types/bun": "^1.4.4",
     "@types/react": "^19.0.0",
+    "@types/yaireo__tagify": "^4.27.0",
     "typescript": "~6.0.2"
   },
   "browserslist": {

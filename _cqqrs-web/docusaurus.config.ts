@@ -3,6 +3,7 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { environment } from './environment/environment';
 
 const { version } = JSON.parse(readFileSync(join(__dirname, 'package.json'), 'utf-8'));
 
@@ -105,6 +106,11 @@ const config: Config = {
 					to: '/directory',
 					label: 'Directory',
 					position: 'left',
+				},
+				{
+					type: 'custom-text',
+					label: environment.theme.environmentName,
+					position: 'right',
 				},
 			],
 		},

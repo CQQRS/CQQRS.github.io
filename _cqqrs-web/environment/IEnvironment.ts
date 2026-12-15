@@ -1,4 +1,4 @@
-export interface IReportEnvironment {
+export interface IEnvironment {
 	cqqApiRoot: string;
 	reportApi: string;
 	reportApiRoot: string;
@@ -10,5 +10,9 @@ export interface IReportEnvironment {
 	mailchimp: {
 		templateId: number,
 		audienceId: string
+	};
+
+	theme: {
+		environmentName: string
 	}
 }
