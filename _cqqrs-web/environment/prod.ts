@@ -15,6 +15,6 @@ export const environment: IEnvironment = {
 	},
 
 	theme: {
-		environmentName: "PROD"
+		environmentName: ""
 	}
 }
