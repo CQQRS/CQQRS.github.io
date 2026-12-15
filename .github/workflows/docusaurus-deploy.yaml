@@ -32,6 +32,7 @@ jobs:
       - name: Install and Build 🔧
         run: |
           cd _cqqrs-web
+          cp ./environment/prod.ts ./environment/environment.ts
           bun ci
           bun run build
 
