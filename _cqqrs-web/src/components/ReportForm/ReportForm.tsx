@@ -222,7 +222,12 @@ export default function ReportFormBuilder({ }: ReportFormBuilderProps) {
 				Enter the callsigns you worked, heard or tried, separating each with a comma.
 				Leave blank if none.
 				<br />
-				eg. VK1AA, VK2BB, VK3CC
+				eg. VK1AA, VK2BB, VK3CC.  Do not include prefixes or suffixes.
+				
+				<br /><br />
+				<p>
+					<b>Note: Invalid callsigns will show in RED.  Please correct them as they will not be included in your report.</b>
+				</p>
 
 {formState.get("heard40")}
 				<div className="grid gap-4 md:grid-cols-2">
