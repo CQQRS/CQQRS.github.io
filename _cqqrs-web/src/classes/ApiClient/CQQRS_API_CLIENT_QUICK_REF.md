@@ -24,8 +24,8 @@ const client = createCqqrsClient();
 |--------|----------|-------------|
 | `getAll()` | `GET /members/` | Get all members |
 | `get(callsign)` | `GET /members/{callsign}` | Get a specific member |
-| `getAvatar(callsign)` | `GET /members/{callsign}/avitar` | Get member avatar |
-| `uploadAvatar(callsign, file)` | `POST /members/{callsign}/avitar` | Upload member avatar |
+| `getAvatar(callsign)` | `GET /members/{callsign}/avatar` | Get member avatar |
+| `uploadAvatar(callsign, file)` | `POST /members/{callsign}/avatar` | Upload member avatar |
 | `upsert(members)` | `POST /members/` | Create or update multiple members |
 
 ## Common Patterns

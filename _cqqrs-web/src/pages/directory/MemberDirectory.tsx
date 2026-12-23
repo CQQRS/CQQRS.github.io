@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { MemberEntry } from "@site/src/classes/MemberDirectory";
 import { CqqrsApiClient } from "@site/src/classes/ApiClient/CqqrsApiClient";
 import { environment } from "@site/environment/environment";
-import Avitar from "@site/src/components/Avitar";
+import Avatar from "@site/src/components/Avatar";
 
 interface MemberDirectoryProps {
 	photo: File | undefined
@@ -85,7 +85,7 @@ export default function MemberDirectory({ }: MemberDirectoryProps) {
 						<ul style={ulStyle}>
 							{group.value.map(item => (
 								<li key={item.callsign}>
-									<Avitar callsign={item.callsign}></Avitar>
+									<Avatar callsign={item.callsign}></Avatar>
 									<b>{item.callsign}</b> &nbsp;
 									{item.name} in {item.qth}
 								</li>

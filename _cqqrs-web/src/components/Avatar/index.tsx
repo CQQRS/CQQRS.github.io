@@ -2,17 +2,17 @@ import { useEffect, useState, type CSSProperties } from "react";
 
 import { environment } from "@site/environment/environment";
 
-interface AvitarProps {
+interface AvatarProps {
 	callsign: string,
 	height?: string
 }
-export default function Avitar({ callsign, height = "60px" }: AvitarProps) {
+export default function Avatar({ callsign, height = "60px" }: AvatarProps) {
 
 	const [url, setUrl] = useState<string|undefined>(undefined);
 
 	useEffect(() => {
 
-		setUrl(`${environment.cqqApiRoot}/members/${callsign}/avitar`);
+		setUrl(`${environment.cqqApiRoot}/members/${callsign}/Avatar`);
 
 	}, []);
 

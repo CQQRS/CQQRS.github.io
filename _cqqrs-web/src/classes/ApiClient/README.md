@@ -64,8 +64,8 @@ const reports = await client.reports.getAll(2026, 44);
 ### Members
 - `GET /members/` - Get all members
 - `GET /members/{callsign}` - Get a specific member
-- `GET /members/{callsign}/avitar` - Get member avatar
-- `POST /members/{callsign}/avitar` - Upload member avatar
+- `GET /members/{callsign}/avatar` - Get member avatar
+- `POST /members/{callsign}/avatar` - Upload member avatar
 
 ## Features
 

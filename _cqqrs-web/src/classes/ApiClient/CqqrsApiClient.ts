@@ -300,7 +300,7 @@ class MembersApi {
 	 * ```
 	 */
 	async getAvatar(callsign: string): Promise<Blob> {
-		const url = `${this.client['baseUrl']}/${this.client['apiVersion']}/members/${encodeURIComponent(callsign)}/avitar`;
+		const url = `${this.client['baseUrl']}/${this.client['apiVersion']}/members/${encodeURIComponent(callsign)}/avatar`;
 
 		const controller = new AbortController();
 		const timeoutId = setTimeout(() => controller.abort(), this.client['timeout']);
@@ -342,7 +342,7 @@ class MembersApi {
 		const formData = new FormData();
 		formData.append('file', imageFile);
 
-		const url = `${this.client['baseUrl']}/${this.client['apiVersion']}/members/${encodeURIComponent(callsign)}/avitar`;
+		const url = `${this.client['baseUrl']}/${this.client['apiVersion']}/members/${encodeURIComponent(callsign)}/avatar`;
 
 		const controller = new AbortController();
 		const timeoutId = setTimeout(() => controller.abort(), this.client['timeout']);

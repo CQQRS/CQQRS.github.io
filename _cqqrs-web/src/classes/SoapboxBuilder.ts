@@ -66,8 +66,8 @@ export class SoapboxBuilder {
 
 		const rowList = [
 			`
-			<td class="avitar">
-				<img src="${environment.cqqApiRoot}/members/${report.callsign.root}/avitar" />
+			<td class="avatar">
+				<img src="${environment.cqqApiRoot}/members/${report.callsign.root}/avatar" />
 			</td>
 			<td class="operator">
 				<div class="name">${report.name} ${report.callsign}</div>
@@ -163,12 +163,12 @@ export class SoapboxBuilder {
 				color: #444
 			}
 
-			#soapbox-root .avitar {
+			#soapbox-root .avatar {
 				width: 60px;
 				padding-left: 15px;
 			}
 
-			#soapbox-root .avitar img {
+			#soapbox-root .avatar img {
 				object-fit: cover;
 				height: 60px;
 				width: 60px;
