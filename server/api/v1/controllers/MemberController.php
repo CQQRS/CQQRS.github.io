@@ -49,18 +49,18 @@ class MemberController implements IRoutedController
 			$this->GetCallsign($req->params['callsign'])
 		)->where('callsign', RouteGuard::$Callsign);
 
-		// GET /{callsign}/avitar
+		// GET /{callsign}/avatar
 		$this->_router->get(
-			"/{callsign}/avitar",
+			"/{callsign}/av[ai]tar",
 			fn(Request $req) =>
-			$this->GetAvitar($req->params['callsign'])
+			$this->GetAvatar($req->params['callsign'])
 		);  //no routeguard as sometimes people use a silly callsign
 
-		// POST /{callsign}/avitar
+		// POST /{callsign}/avatar
 		$this->_router->post(
-			"/{callsign}/avitar",
+			"/{callsign}/avatar",
 			fn(Request $req) =>
-			$this->SetAvitar($req->params['callsign'])
+			$this->SetAvatar($req->params['callsign'])
 		)->where('callsign', RouteGuard::$Callsign);
 	}
 
@@ -96,13 +96,13 @@ class MemberController implements IRoutedController
 		throw new HttpException(404, "Not found.");
 	}
 
-	private function GetAvitar(string $callsign)
+	private function GetAvatar(string $callsign)
 	{
 
-		$filePath = Config::AvitarPath . "/" . $callsign . "_100.jpg";
+		$filePath = Config::AvatarPath . "/" . $callsign . "_100.jpg";
 		if (!file_exists($filePath)) {
 			$this->_log->Debug($callsign . "not found, returning placeholder");
-			$filePath = Config::AvitarPath . "/404_100.jpg";
+			$filePath = Config::AvatarPath . "/404_100.jpg";
 		}
 
 		(new ETagManager())->FromFileMDate($filePath)->Set();
@@ -115,7 +115,7 @@ class MemberController implements IRoutedController
 		return Response::Blank();
 	}
 
-	private function SetAvitar(string $callsign)
+	private function SetAvatar(string $callsign)
 	{
 		$this->_log->Debug("filePath setup");
 
@@ -152,7 +152,7 @@ class MemberController implements IRoutedController
 		}
 
 		// Move uploaded file to final location
-		$filePath = Config::AvitarPath . "/" . $callsign . ".jpg";
+		$filePath = Config::AvatarPath . "/" . $callsign . ".jpg";
 		$this->_log->Debug("Moving to: " . $filePath);
 
 		if (!move_uploaded_file($uploadedFile['tmp_name'], $filePath)) {
@@ -165,7 +165,7 @@ class MemberController implements IRoutedController
 		$renamed = Paths::AppendSuffixToFileName($filePath, "_100");
 		ImageUtils::ResizeLongEdge($filePath, $renamed, 100);
 
-		$getUrl = Config::API_ROOT . "/members/" . urlencode($callsign) . "/avitar";
+		$getUrl = Config::API_ROOT . "/members/" . urlencode($callsign) . "/avatar";
 		header("Location: " . $getUrl);
 
 		$data = [

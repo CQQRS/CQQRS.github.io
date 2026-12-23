@@ -89,7 +89,7 @@ function rotateSize(width: number, height: number, rotation: number) {
 	}
 }
 
-export default function AvitarUpdator() {
+export default function AvatarUpdater() {
 	const [image, setImage] = useState<File[]>([]);
 	const [imageUrl, setImageUrl] = useState<string>("");
 	const [crop, setCrop] = useState<Point>({ x: 0, y: 0 })
@@ -152,7 +152,7 @@ export default function AvitarUpdator() {
 			throw new Error("Callsign is required");
 		}
 
-		const url = `${environment.cqqApiRoot}/members/${callsign}/avitar`
+		const url = `${environment.cqqApiRoot}/members/${callsign}/avatar`
 
 		console.log("Uploading to:", url);
 		console.log("Image URL:", imageUrl.substring(0, 50) + "...");

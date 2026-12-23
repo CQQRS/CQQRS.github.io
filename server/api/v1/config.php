@@ -10,7 +10,7 @@ class Config {
 	public const LOG_DIR = self::PROJECT_ROOT . '/logs';
 
 	public const MemberDirectoryPath = self::DATA_ROOT . "/memberDirectory.json";
-	public const AvitarPath = self::DATA_ROOT . "/avitars";
+	public const AvatarPath = self::DATA_ROOT . "/avatars";
 
 	public const V1_URI_KEY = 'api/v1';
 }

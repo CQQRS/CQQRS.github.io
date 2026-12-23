@@ -29,7 +29,7 @@ for (const v of members) {
 	try {
 		console.log("Uploading ", v.callsign);
 
-		const url = `${environment.cqqApiRoot}/../../resource/avitar/${v.callsign}_1.jpg`;
+		const url = `${environment.cqqApiRoot}/../../resource/avatar/${v.callsign}_1.jpg`;
 		const response = await fetch(url);
 		const blob = await response.blob();
 		const file = new File([blob], `${v.callsign}.jpg`, { type: 'image/jpeg' });
