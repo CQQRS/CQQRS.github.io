@@ -89,9 +89,9 @@ section](./encapsulatingColumn.md).
 :::info
 
 **Upon Completion**  
-When each item is completed, [add it to the runsheet](./editRunsheet.md) under this
-heading as a new bullet point.  Keep it short and descriptive as it will be used
-for the newsletter index.
+When each item is completed, [add it to the runsheet](./editRunsheet.md) under
+this heading as a new bullet point.  Keep it short and descriptive as it will be
+used for the newsletter index.
 
 Also add the contributor's callsign to the bottom the the runsheet so that
 they're acknowledged as a contributor.
@@ -111,9 +111,9 @@ their submission is nearly always well received.  No-one should feel attacked.
 :::info
 
 **Upon Completion**  
-When each item is completed, [add it to the runsheet](./editRunsheet.md) under this
-heading as a new bullet point.  Keep it short and descriptive as it will be used
-for the newsletter index.
+When each item is completed, [add it to the runsheet](./editRunsheet.md) under
+this heading as a new bullet point.  Keep it short and descriptive as it will be
+used for the newsletter index.
 
 Also add the contributor's callsign to the bottom the the runsheet so that
 they're acknowledged as a contributor.
@@ -137,9 +137,9 @@ that's fine.
 :::info
 
 **Upon Completion**  
-When each item is completed, [add it to the runsheet](./editRunsheet.md) under this
-heading as a new bullet point.  Keep it short and descriptive as it will be used
-for the newsletter index.
+When each item is completed, [add it to the runsheet](./editRunsheet.md) under
+this heading as a new bullet point.  Keep it short and descriptive as it will be
+used for the newsletter index.
 
 Also add the contributor's callsign to the bottom the the runsheet so that
 they're acknowledged as a contributor.
@@ -156,8 +156,7 @@ events may also be added to run over multiple editions.
 ### Reports
 All reports are automatically generated from member submissions, but need to be
 manually inserted into the MailChimp editor.  To generate the report components,
-follow the **[Publishing](/publishing/) -> Report
-Generation** link.
+follow the **[Publishing](/publishing/) -> Report Generation** link.
 
 1.  Add anyone who has contributed content in this edition, found at the bottom
 of the runsheet, to the *Additional contributors* input.
@@ -184,8 +183,8 @@ If it shows a broken link or a placeholder, find a suitable image from QRZ.com,
 supplied image, or an image of a landmark in their home town (ensure Creative
 Commons license).
 
-Use the [Update Member Avatar](/publishing/updateAvatar/)
-tool to set their avatar.
+Use the [Update Member Avatar](/publishing/updateAvatar/) tool to set their
+avatar.
 
 #### [ ] Contributors
 The *contributors* total and stations should be copied to the contributors
@@ -205,16 +204,19 @@ the contents with the copied code.
 2.  Select the `SOAPBOX_HERE` element in the MailChimp editor, and replace the
 contents with the copied code.
 
-:::tip
+:::warning
 
-If a contributor has done something crazy and you need to edit their submission,
-you can either edit the generated HTML, or you may re-enter their report on the
-[report submission page](/report-form/?override) (use
-this link to override the submission window).
+If a contributor has submitted content unsuitable for police society you can
+either edit the generated HTML, or you may re-enter their report on the [report
+submission page](/report-form/?override) (use this link to override the
+submission window).
 
-Images wil remain attached to the report. If in the unlikely event you need to
+Images will remain attached to the report. If in the unlikely event you need to
 remove submitted images, either edit the HTML or uploaded new images to replace
 those supplied.
+
+Editing user submissions should only be triggered by exceptional circumstances.
+It is not encouraged and should be considered only with great circumspection.
 
 :::
 
