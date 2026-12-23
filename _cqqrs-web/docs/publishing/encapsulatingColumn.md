@@ -19,7 +19,7 @@ Sections with an Encapsulating Column include:
 
 :::warning
 
-When creating a new item, don't exit the templated item.  Make a copy and edit
+When creating a new item, don't edit the templated item.  Make a copy and edit
 it instead so that there's always an item template available.
 
 
@@ -32,7 +32,7 @@ be selected with a border.
 #### Incorrect
 ![](media/mailchimp_select_text.png)
 
-The image below shows the text area selected.  Note the title bar on the top
+The image above shows the text area selected.  Note the title bar on the top
 left labelled "TEXT".  This is the **incorrect** item to select.
 
 #### Correct
