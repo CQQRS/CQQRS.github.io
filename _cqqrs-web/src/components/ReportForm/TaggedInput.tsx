@@ -3,6 +3,7 @@ import Tagify from "@yaireo/tagify";
 import type { TagData, TagifySettings } from "@yaireo/tagify";
 import "@yaireo/tagify/dist/tagify.css";
 import "./TaggedInput.module.css"
+import { Callsign } from "@site/src/classes/Callsign";
 
 interface Props {
 	id: string;
@@ -28,7 +29,8 @@ export default function TaggedInput({ id, className, placeholder, regex, value, 
 			keepInvalidTags: true,
 			editTags: 1,
 			validate: (tag: TagData) => {
-				tag.value = tag.value.toUpperCase();
+				const callsign = new Callsign(tag.value);
+				tag.value = callsign.root;
 				return isAllowed(tag.value) ? true : `Invalid callsign`
 			},
 			originalInputValueFormat: (values: TagData[]) => values.map((v) => v.value).join(","),

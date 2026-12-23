@@ -36,7 +36,8 @@ export class SoapboxBuilder {
 
 		this._reportList.map(v => {
 			
-			if( v.comments.length == 0 
+			if( v.qsoList.length == 0
+				&& v.comments.length == 0 
 				&& v.photos.length == 0
 			) return;
 
