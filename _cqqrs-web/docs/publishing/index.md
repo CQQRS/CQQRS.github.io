@@ -108,6 +108,9 @@ addressing the issue, not the person.  A friendly email asking them to re-word
 their submission is nearly always well received.  No-one should feel attacked.
 - It should not be used to promote an event or program.  Use *Notices* instead.
 
+See these [instructions for adding a new item to this
+section](./encapsulatingColumn.md). 
+
 :::info
 
 **Upon Completion**  
@@ -133,6 +136,9 @@ all amateur radio related content.  Use your discretion.
 promotion.  Unless the author is part of our community they are treated as spam.
 If a **member** writes a feature article about an app and how it benefits them,
 that's fine. 
+
+See these [instructions for adding a new item to this
+section](./encapsulatingColumn.md). 
 
 :::info
 
