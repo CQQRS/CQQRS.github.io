@@ -84,12 +84,12 @@ or two, and more than two images have been provided, it can probably be treated
 as a feature.  Use your discretion.
 
 See these [instructions for adding a new item to this
-section](encapsulatingColumn). 
+section](./encapsulatingColumn.md). 
 
 :::info
 
 **Upon Completion**  
-When each item is completed, [add it to the runsheet](editRunsheet) under this
+When each item is completed, [add it to the runsheet](./editRunsheet.md) under this
 heading as a new bullet point.  Keep it short and descriptive as it will be used
 for the newsletter index.
 
@@ -111,7 +111,7 @@ their submission is nearly always well received.  No-one should feel attacked.
 :::info
 
 **Upon Completion**  
-When each item is completed, [add it to the runsheet](editRunsheet) under this
+When each item is completed, [add it to the runsheet](./editRunsheet.md) under this
 heading as a new bullet point.  Keep it short and descriptive as it will be used
 for the newsletter index.
 
@@ -137,7 +137,7 @@ that's fine.
 :::info
 
 **Upon Completion**  
-When each item is completed, [add it to the runsheet](editRunsheet) under this
+When each item is completed, [add it to the runsheet](./editRunsheet.md) under this
 heading as a new bullet point.  Keep it short and descriptive as it will be used
 for the newsletter index.
 
@@ -156,7 +156,7 @@ events may also be added to run over multiple editions.
 ### Reports
 All reports are automatically generated from member submissions, but need to be
 manually inserted into the MailChimp editor.  To generate the report components,
-follow the **[Publishing](https://cqqrs.github.io/publishing/) -> Report
+follow the **[Publishing](/publishing/) -> Report
 Generation** link.
 
 1.  Add anyone who has contributed content in this edition, found at the bottom
@@ -184,7 +184,7 @@ If it shows a broken link or a placeholder, find a suitable image from QRZ.com,
 supplied image, or an image of a landmark in their home town (ensure Creative
 Commons license).
 
-Use the [Update Member Avatar](https://cqqrs.github.io/publishing/updateAvatar/)
+Use the [Update Member Avatar](/publishing/updateAvatar/)
 tool to set their avatar.
 
 #### [ ] Contributors
@@ -209,7 +209,7 @@ contents with the copied code.
 
 If a contributor has done something crazy and you need to edit their submission,
 you can either edit the generated HTML, or you may re-enter their report on the
-[report submission page](https://cqqrs.github.io/report-form/?override) (use
+[report submission page](/report-form/?override) (use
 this link to override the submission window).
 
 Images wil remain attached to the report. If in the unlikely event you need to
